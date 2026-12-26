@@ -18,10 +18,8 @@ This is the GitHub profile README repository for TTMK7777. It displays a persona
 ## Content Conventions
 
 - **Format**: Markdown (GitHub Flavored Markdown)
-- **Badges**: shields.io format
-- **Stats**: github-readme-stats.vercel.app
 - **Tone**: Professional, concise
-- **Language**: English (primary)
+- **Language**: Japanese and English
 
 ## Workflow
 
